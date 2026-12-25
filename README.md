@@ -1,86 +1,58 @@
 ### Merhaba, ben Gökçen! 👋
 
-**BilgeAdam Boost** mezunu, **Full Stack .NET Developer** adayıyım.
-
-💻 **Teknik Vizyonum:**
-.NET tabanlı mühendislik altyapımı modern frontend (Next.js/React) ve Headless CMS mimarileriyle birleştirerek projeleri **uçtan uca (end-to-end)** bütüncül bir yaklaşımla ele alıyorum.
-
-🚀 **Neler Yapıyorum?**
-* **Backend:** C#, .NET Core, ASP.NET MVC, Entity Framework ve MS SQL ile katmanlı mimaride güvenli backend sistemleri kuruyorum.
-* **Frontend:** React, Next.js ve modern JavaScript ile dinamik, responsive ve performans odaklı arayüzler geliştiriyorum.
-* **Süreç:** Fikir aşamasından canlıya almaya (deployment) kadar tüm yazılım yaşam döngüsünde aktif rol alıyor; sürdürülebilir ve ölçeklenebilir yazılımlar geliştirmeyi hedefliyorum.
+**Full Stack .NET Developer & Frontend Developer** olarak C#, ASP.NET Core ve MS SQL ile katmanlı mimaride backend sistemleri; React, Next.js ve TypeScript ile yüksek performanslı arayüzler geliştiriyorum. Kurumsal web projelerini fikir aşamasından canlıya almaya (deployment & SEO) kadar uçtan uca yönetiyorum.
 
 ---
 
-### 🌟 Öne Çıkan Projem: SKYVERSE STUDIO
+### 🌟 Canlıda Olan Öne Çıkan Projelerim
+*(Müşteri gizliliği nedeniyle ticari projelerin kaynak kodları Private tutulmaktadır.)*
 
-Canlıya alınmış, yüksek performanslı dijital ajans platformu.
-*Müşteri gizliliği nedeniyle kaynak kodları Private (Gizli) tutulmaktadır.*
-
+#### 🚀 Skyverse Studio — Dijital Ajans Web Platformu
 🌐 **Canlı Site:** [studioskyverse.com](https://studioskyverse.com)
+* **Mimari & Arayüz:** Next.js, React, Tailwind CSS, Framer Motion ve OGL (WebGL) ile interaktif 3D efektli, SSR/SSG performans odaklı yapı.
+* **İçerik & SEO:** Headless WordPress & GraphQL entegrasyonu, dinamik metadata, JSON-LD ve Sitemap yapılandırması.
+* **Deployment:** Linux hosting üzerinde cPanel (Node.js) ile canlıya alma.
 
-| Alan | Detaylar |
-| :--- | :--- |
-| **Mimari & Teknoloji** | **Next.js 16 (App Router)** & **React 19** ile SSR/SSG yapısı. |
-| **Arayüz & Tasarım** | **Tailwind CSS v4** ile modern tasarım sistemi, **Framer Motion** animasyonları ve **OGL (WebGL)** ile 3D Galaxy efektleri. |
-| **Veri Yönetimi** | **Headless WordPress** CMS. Frontend tarafında **GraphQL** ile dinamik veri akışı. |
-| **SEO & Performans** | Dinamik Metadata, JSON-LD Schema ve otomatik Sitemap yönetimi ile SERP optimizasyonu. |
-| **Deployment** | Linux hosting üzerinde **cPanel Node.js App** yöneticisi ile sunucu taraflı yapılandırma (Env variables, robots.txt). |
+#### 🛋️ Bayar Home — Kurumsal Web Sitesi & Katalog Sistemi
+🌐 **Canlı Site:** [bayarhome.com](https://bayarhome.com)
+* **Mimari:** Next.js (SSG/ISR) ve Headless WordPress (ACF) tabanlı SEO uyumlu kurumsal platform.
+* **Otomasyon:** Google Sheets API, Apps Script ve Webhook entegrasyonu ile dinamik ürün kataloğu ve fiyat güncelleme sistemi.
+* **Deployment:** Vercel, Odeaweb, domain yapılandırması ve Google Search Console entegrasyonu.
 
----
-
-### 💻 Diğer Projelerim
-
-#### 📦 BaSalesManagement App (Satış ve Stok Takip Sistemi)
-*Ekip projesi olarak geliştirilen kurumsal ölçekli yönetim paneli.*
-* **Rolüm:** Çok katmanlı mimari kurgusu, TR/EN çoklu dil desteği, rol tabanlı yetkilendirme (Identity), ürün ve stok modülleri.
-* **Teknolojiler:** ASP.NET Core MVC, Web API, EF Core, SQL Server, Repository Pattern, DTO, ApexCharts, Hangfire, FluentValidation, Mapster.
-
-#### 👥 İnsan Kaynakları Yönetim Platformu
-*Bilge Adam bitirme projesi.*
-* **Rolüm:** Çalışan yönetimi, izin takip süreçleri, katmanlı mimari yapısı ve kullanıcı arayüzü geliştirmeleri.
-* **Teknolojiler:** ASP.NET Core MVC, EF Core, SQL Server, Razor, Repository Pattern, AutoMapper, DataTables, Select2.
+#### 🏗️ AKC Yapı — Mimarlık Kurumsal Web Sitesi
+🌐 **Canlı Site:** [akcyapimimarlik.com](https://akcyapimimarlik.com)
+* **Mimari & Özellikler:** Next.js, TypeScript ve Supabase ile geliştirilmiş özel içerik yönetim panelli (Admin) kurumsal site.
+* **Detaylar:** Admin panelinde dinamik proje yönetimi, sürükle-bırak sıralama (`dnd-kit`), görsel galeri (`Swiper`) ve `Nodemailer` iletişim altyapısı.
 
 ---
 
-### 🛠️ Yetkinlikler & Araçlar
+### 💻 .NET Ekip Projelerim
 
-**Backend & Mimari:**
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=flat&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-![SOLID](https://img.shields.io/badge/SOLID-Principles-blue?style=flat)
-![N-Tier](https://img.shields.io/badge/Architecture-N--Tier-orange?style=flat)
-
-**Frontend & UI:**
-![React](https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat&logo=next.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_v4-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white)
-
-**Veri & CMS:**
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-![WordPress](https://img.shields.io/badge/Headless_WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
-
-**DevOps & Araçlar:**
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat&logo=azure-devops&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux_Hosting-FCC624?style=flat&logo=linux&logoColor=black)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat&logo=cpanel&logoColor=white)
+* **📦 BaSalesManagement (Satış ve Stok Takip Sistemi):** Birden fazla ekibin dönüşümlü geliştirdiği mevcut kod tabanına dahil olarak N-Tier mimari, ASP.NET Core Identity (rol tabanlı yetkilendirme), TR/EN çoklu dil desteği ve ürün/sipariş/stok modüllerinde aktif rol aldım.
+  * *Teknolojiler:* `ASP.NET Core MVC`, `Web API`, `EF Core`, `SQL Server`, `Hangfire`, `FluentValidation`, `Mapster`, `ApexCharts`, `Bootstrap`
+* **👥 İnsan Kaynakları Yönetim Platformu:** Çalışan yönetimi, izin takibi ve görsel raporlama modüllerini içeren kurumsal web uygulaması.
+  * *Teknolojiler:* `ASP.NET Core MVC`, `EF Core`, `SQL Server`, `AutoMapper`, `jQuery`, `Bootstrap`, `ApexCharts`, `DataTables`
 
 ---
 
-### 🎓 Eğitim
+### 🛠️ Teknik Yetkinlikler
 
-**Bilge Adam Akademi** | Full Stack .NET Developer (2024 - 2025)
-* 10 aylık yoğun programda C# ve .NET Core ekosistemi ile backend, React.js ile frontend geliştirme süreçlerini uçtan uca deneyimledim.
-* Projelerimi Git ve Azure DevOps kullanarak profesyonel süreçlerle yönettim.
+* **Frontend:** `Next.js` · `React` · `TypeScript` · `JavaScript (ES6+)` · `HTML5` · `CSS3` · `Tailwind CSS` · `Bootstrap` · `Framer Motion` · `WebGL (OGL)`
+* **Backend:** `C#` · `ASP.NET Core MVC` · `ASP.NET Core Web API` · `ASP.NET Core Identity` · `RESTful API` · `LINQ` · `Node.js`
+* **Veritabanı & CMS:** `MS SQL Server` · `Entity Framework Core` · `Supabase` · `GraphQL` · `Headless WordPress (ACF)` · `Google Sheets API` · `Webhooks`
+* **Mimari & Metodoloji:** `N-Tier Mimari` · `SOLID` · `OOP` · `Repository & Service Pattern` · `Dependency Injection` · `SSR / SSG / ISR` · `Agile / Scrum`
+* **Araçlar & Deployment:** `Git` · `GitHub` · `Azure DevOps` · `Vercel` · `Linux Hosting` · `cPanel` · `Google Apps Script` · `Teknik SEO`
+
+---
+
+### 🎓 Eğitim & Sertifikalar
+* **Atatürk Üniversitesi** — Web Tasarımı ve Kodlama *(2026 – Devam ediyor)*
+* **BilgeAdam Akademi** — Full Stack .NET Developer *(2024 – 2025, 10 Ay)*
+* **Atatürk Üniversitesi** — Çocuk Gelişimi Lisans *(2020 – 2024)*
 
 ---
 
 ### 📫 İletişim
-
-* [LinkedIn Profilim](https://www.linkedin.com/in/fgokcengumus)
+* **LinkedIn:** [linkedin.com/in/fgokcengumus](https://linkedin.com/in/fgokcengumus)
+* **Web / Ajans:** [studioskyverse.com](https://studioskyverse.com)
+* **E-posta:** fatmagokcengumus@gmail.com
